@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사례관리론 핵심 개념 지도</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>사례관리론 핵심 개념 지도</h1>
+            <h2 id="chapter-title">1강: 사례관리의 관점</h2>
+            <div class="chapter-controls">
+                <button id="prev-chapter">←</button>
+                <p class="chapter-counter"><span id="current-chapter">1</span> / <span id="total-chapters">14</span></p>
+                <button id="next-chapter">→</button>
+            </div>
+            <p class="instruction">스페이스 바를 눌러 다음 개념을 확인하세요 | ← → 키로 챕터 이동</p>
+            <p class="counter">개념 <span id="concept-count">0</span> / <span id="total-concepts">0</span></p>
+        </div>
+        <div id="canvas-container">
+            <svg id="concept-map" width="100%" height="100%"></svg>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
